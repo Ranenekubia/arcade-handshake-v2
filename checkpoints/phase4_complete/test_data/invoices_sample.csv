@@ -1,0 +1,5 @@
+InvoiceNumber,InvoiceDate,DueDate,Contract Number,Reference,ContactName,From Entity,Description,AccountCode,Net Amount,VAT Amount,Gross Amount,Payment Bank Details,ShowDate,Currency
+ARC/I25-000002,2025-11-20,2025-11-27,BKG-2025-001,Tekno Disco @ Berghain,DATA ONLY,Arcade Talent Agency Ltd,Booking Fee,Booking Fee,2000,0,2000,Arcade Account,2025-11-20,GBP
+ARC/I25-000003,2025-11-21,2025-11-28,BKG-2025-002,Manda Moor @ Kirrolus,Kirrolus Elyas,Arcade Talent Agency Ltd,Artist Fee,Artist Fee,4000,0,4000,Arcade Account,2025-11-21,GBP
+ARC/I25-000005,2025-11-22,2025-11-29,BKG-2025-003,Kerri Chandler @ Fabric,Fabric London,Arcade Talent Agency Ltd,Booking Fee,Booking Fee,3000,600,3600,Arcade Account,2025-11-22,GBP
+ARC/I25-000006,2025-11-22,2025-11-29,BKG-2025-003,Kerri Chandler @ Fabric,Fabric London,Arcade Talent Agency Ltd,Work Permit,Work Permit,150,0,150,Arcade Account,2025-11-22,GBP
